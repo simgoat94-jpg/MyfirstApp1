@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyFirstApp</string>
+    <string name="main_text">Мое первое приложение</string>
+    <string name="student_info">Керьяков\n3.2ИСИП-1</string>
+    <string name="avatar_description">Аватар автора</string>
+    <string name="menu_description">Меню описание</string>
+    <string name="like_description">как описание</string>
+    <string name="share_description">общее описание</string>
+    <string name="views_description">описание видов</string>
+    <string name="edit_post">Редактировать</string>
+    <string name="remove_post">Удалить</string>
+    <string name="post_hint">Что у вас нового?</string>
+    <string name="save_post">Опубликовать</string>
+    <string name="cancel_edit_hint">Редактирование...</string>
+    <string name="cancel_edit">Отменить</string>
+</resources>
